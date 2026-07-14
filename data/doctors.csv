@@ -1,0 +1,6 @@
+doctor_name,specialty,available_slots
+Dr. Sato,General Medicine,"Mon 10:00, Wed 14:00, Fri 09:00"
+Dr. Ahmed,Cardiology,"Tue 11:00, Thu 15:00"
+Dr. Lopez,Endocrinology,"Tue 09:00, Thu 10:00"
+Dr. Chen,General Medicine,"Mon 09:00, Tue 13:00, Fri 16:00"
+Dr. Rossi,Pulmonology,"Wed 10:00, Fri 11:00"

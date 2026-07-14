@@ -1,0 +1,19 @@
+# Sensitive
+.env
+
+# Python environment (huge and rebuildable from requirements.txt)
+venv/
+
+# FAISS indexes (large binaries, rebuildable from rag.py)
+faiss_patients/
+faiss_medical/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Screenshots (submitted separately as a zip)
+screenshots/
